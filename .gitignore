@@ -1,7 +1,26 @@
+# Python
 .venv/
 __pycache__/
-*.pcap
-*.log
-*.joblib
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Data, captures and logs
 data/
+*.csv
+*.parquet
+*.pcap
+*.pcapng
+*.log
+
+# Trained models
+*.joblib
+*.pkl
+
+# Secrets and environment
 .env
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
